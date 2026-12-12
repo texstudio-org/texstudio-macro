@@ -1,0 +1,16 @@
+{
+    "abbrev": "",
+    "checkState": 2,
+    "description": [
+        "This macro inserts \\\\[] and places the cursor between the brackets. It is intended to work around an autocomplete issue where typing \\\\[ expands to \\\\[\\]."
+    ],
+    "formatVersion": 2,
+    "menu": "LaTeX",
+    "name": "newline with option",
+    "shortcut": "",
+    "tag": [
+        "\\\\[%|]"
+    ],
+    "trigger": "#nl",
+    "type": "Snippet"
+}
