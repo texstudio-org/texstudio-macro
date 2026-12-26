@@ -1,0 +1,25 @@
+{
+    "abbrev": "",
+    "checkState": 2,
+    "description": [
+        "Enable/disable txs quote replacement. This only works, if it is actiavted in option/editor/quote replacement.\nThis allws temperorary activation/deactivation of this feature."
+    ],
+    "formatVersion": 2,
+    "menu": "",
+    "name": "toggle quote replacement",
+    "shortcut": "",
+    "tag": [
+        "for(var elem in macros){",
+        "\tif(macros[elem].name==\"TMX:Replace Quote Close\"){",
+        "\t\tvar val=macros[elem].checkState()",
+        "\t\tmacros[elem].setCheckState(2-val)",
+        "\t}",
+        "\tif(macros[elem].name==\"TMX:Replace Quote Open\"){",
+        "\t\tvar val=macros[elem].checkState()",
+        "\t\tmacros[elem].setCheckState(2-val)",
+        "\t}",
+        "}"
+    ],
+    "trigger": "",
+    "type": "Script"
+}
